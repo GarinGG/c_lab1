@@ -1,0 +1,23 @@
+﻿{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Nazarenko_ISЗ-233_Dz1/1.0.0": {
+        "runtime": {
+          "Nazarenko_ISЗ-233_Dz1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Nazarenko_ISЗ-233_Dz1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

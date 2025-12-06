@@ -1,0 +1,15 @@
+﻿C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.AssemblyInfoInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.AssemblyInfo.cs
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.csproj.CoreCompileInputs.cache
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\bin\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.exe
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\bin\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.deps.json
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\bin\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.runtimeconfig.json
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\bin\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.dll
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\bin\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.pdb
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.dll
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\refint\Nazarenko_ISЗ-233_Dz1.dll
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.pdb
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.genruntimeconfig.cache
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\ref\Nazarenko_ISЗ-233_Dz1.dll
+C:\Users\asmed\OneDrive\Documentos\c#\Nazarenko_ISЗ-233_Dz1\Nazarenko_ISЗ-233_Dz1\obj\Debug\net8.0\Nazarenko_ISЗ-233_Dz1.sourcelink.json
